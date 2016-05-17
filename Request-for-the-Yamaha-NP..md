@@ -65,3 +65,41 @@
 ```
 <?xml version="1.0" encoding="utf-8"?><YAMAHA_AV cmd="PUT"><System><Input><Input_Sel>DIGITAL2</Input_Sel></Input></System></YAMAHA_AV>
 ```
+
+# Hardware commands
+
+## Toggle tray
+
+```
+<?xml version="1.0" encoding="utf-8"?><YAMAHA_AV cmd="PUT"><System><Misc><Tray>Open/Close</Tray></Misc></System></YAMAHA_AV>
+```
+
+# Volume commands
+
+## Get volume level
+
+### POST
+
+```
+<?xml version="1.0" encoding="utf-8"?><YAMAHA_AV cmd="GET"><System><Volume><Lvl>GetParam</Lvl></Volume></System></YAMAHA_AV>
+```
+
+### GET
+
+```
+<YAMAHA_AV rsp="GET" RC="0"><System><Volume><Lvl>13</Lvl></Volume></System></YAMAHA_AV>
+```
+
+## Volume control
+
+### Up
+
+```
+<?xml version="1.0" encoding="utf-8"?><YAMAHA_AV cmd="PUT"><System><Volume><Lvl>Up</Lvl></Volume></System></YAMAHA_AV>
+```
+
+### Down
+
+```
+<?xml version="1.0" encoding="utf-8"?><YAMAHA_AV cmd="PUT"><System><Volume><Lvl>Down</Lvl></Volume></System></YAMAHA_AV>
+```
